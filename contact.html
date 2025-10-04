@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - FoodFront</title>
+    <link rel="icon" type="image/x-icon" href="assets/logo/food_front_logo.png">
+
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <!-- Base CSS (Common Styles) -->
+    <link rel="stylesheet" href="css/base.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body class="bg-white">
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="navbar">
+        <div class="container flex-row justify-between items-center py-3">
+            <a href="index.html" class="text-3xl font-heading text-brand-orange flex-row items-center">
+                <img src="assets/logo/food_front_logo.png" alt="Restoran Logo" class="mr-3"> FoodFront
+            </a>
+            <!-- Navigation Links -->
+            <nav class="nav-links-container">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#menu" class="nav-link">Menu</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <button id="nav-book" class="btn btn-orange nav-book-btn" onclick="window.location.href='index.html#reservation'">Book A Table</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE TITLE HERO -->
+        <section class="hero-section">
+            <div class="container">
+                <h1 class="font-nunito">Contact Us</h1>
+                <nav>
+                    <a href="index.html" style="color: white">HOME</a> / <span class="text-brand-orange">CONTACT</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 3rem;">
+                     <h4 class="font-heading-pacifico text-brand-orange relative section-title inline-block mb-0 text-xl">Contact Us</h4>
+                     <h2 style="font-size: 2.25rem;" class="font-heading -mt-2">Contact For Any Query</h2>
+                </div>
+                
+                <!-- Contact Info Grid -->
+                <div class="contact-info-grid-simple">
+                    <div class="contact-info-item-simple">
+                        <div class="heading-with-bar">
+                            <h5 class="contact-heading">Booking</h5>
+                            <div class="heading-bar-right"></div>
+                        </div>
+                        <div class="contact-details">
+                            <i class="fas fa-envelope-open contact-icon"></i>
+                            <span class="contact-text">booking@example.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-info-item-simple">
+                        <div class="heading-with-bar">
+                            <h5 class="contact-heading">General</h5>
+                            <div class="heading-bar-right"></div>
+                        </div>
+                        <div class="contact-details">
+                            <i class="fas fa-envelope-open contact-icon"></i>
+                            <span class="contact-text">general@example.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-info-item-simple">
+                        <div class="heading-with-bar">
+                            <h5 class="contact-heading">Technical</h5>
+                            <div class="heading-bar-right"></div>
+                        </div>
+                        <div class="contact-details">
+                            <i class="fas fa-envelope-open contact-icon"></i>
+                            <span class="contact-text">tech@example.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map and Form Grid -->
+                <div class="map-form-grid">
+                    <!-- Map Integration -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13285.127921213855!2d73.03910447644762!3d33.64985477331122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38df956e2740f24b%3A0x900cf1f64c9030d0!2sEmumba%20Private%20Limited!5e0!3m2!1sen!2s!4v1759312572638!5m2!1sen!2s" 
+                            width="100%" 
+                            height="100%" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="contact-form-card">
+                        <form id="contactForm" novalidate>
+                            <div class="contact-form-grid">
+                                <div>
+                                    <input type="text" id="contact-name" class="form-input" placeholder="Your Name" required aria-label="Your Name">
+                                    <p id="contact-name-error" class="error-message"></p>
+                                </div>
+                                <div>
+                                    <input type="email" id="contact-email" class="form-input" placeholder="Your Email" required aria-label="Your Email">
+                                    <p id="contact-email-error" class="error-message"></p>
+                                </div>
+                                <div class="col-span-2">
+                                    <input type="text" id="contact-subject" class="form-input" placeholder="Subject" required aria-label="Subject">
+                                    <p id="contact-subject-error" class="error-message"></p>
+                                </div>
+                                <div class="col-span-2">
+                                    <textarea id="contact-message" class="form-input" placeholder="Message" rows="6" required aria-label="Message"></textarea>
+                                    <p id="contact-message-error" class="error-message"></p>
+                                </div>
+                                <div class="col-span-2">
+                                    <button type="submit" class="btn btn-orange form-input-full">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark-blue text-white py-4">
+        <div class="container footer-content">
+            <p>&copy; FoodFront, All Right Reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Scroll to Top Button -->
+     <button id="scrollToTopBtn" class="btn btn-orange flex-row items-center justify-center"><i class="fa fa-arrow-up"></i></button>
+
+    <!-- Success Message Modal (Custom HTML/CSS) -->
+    <div id="successModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fa fa-check-circle"></i>
+            </div>
+            <h3 id="modalTitle" class="modal-title">Message Sent!</h3>
+            <p>Thank you for contacting us. We will reply shortly.</p>
+            <button id="closeModalBtn" class="btn btn-orange modal-button">Close</button>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Common JavaScript (Must load first) -->
+    <script src="js/common.js"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+</html>

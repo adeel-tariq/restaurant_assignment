@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodFront</title>
+    <link rel="icon" type="image/x-icon" href="assets/logo/food_front_logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <!-- Sweet Alert 2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Base CSS (Common Styles) -->
+    <link rel="stylesheet" href="css/base.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="bg-white">
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="navbar">
+        <div class="container flex-row justify-between items-center py-3">
+            <a href="index.html" class="text-3xl font-heading text-brand-orange flex-row items-center">
+                <img src="assets/logo/food_front_logo.png" alt="Restoran Logo" class="mr-3"> FoodFront
+            </a>
+            <!-- Navigation Links (Hidden on mobile via CSS) -->
+            <nav class="nav-links-container">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button id="nav-book" class="btn btn-orange nav-book-btn">Book A Table</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+             <div class="container">
+                <div class="hero-content-wrapper">
+                    <div class="hero-left">
+                        <h1 class="hero-title font-heading text-white mb-4">Enjoy Our<br>Delicious Meal</h1>
+                        <p class="text-gray-300 mb-6" style="max-width: 32rem;">
+                            Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet
+                        </p>
+                        <button id="hero-book-btn" class="btn btn-orange">Book A Table</button>
+                    </div>
+                    <div class="hero-right">
+                        <div class="hero-image-placeholder">
+                             <img src="assets/banners/hero_1.png" alt="Hero Image" style="width: 500px; height: 500px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="section-padding">
+            <div class="container">
+                <div class="grid-4-col">
+                    <div class="service-tile bg-white text-center">
+                        <i class="fa fa-3x fa-user-tie text-brand-orange mb-4"></i>
+                        <h3 class="font-heading text-xl mb-2">Master Chefs</h3>
+                        <p class="text-sm">Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                    </div>
+                    <div class="service-tile bg-white text-center">
+                        <i class="fa fa-3x fa-utensils text-brand-orange mb-4"></i>
+                        <h3 class="font-heading text-xl mb-2">Quality Food</h3>
+                        <p class="text-sm">Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                    </div>
+                    <div class="service-tile bg-white text-center">
+                        <i class="fa fa-3x fa-cart-plus text-brand-orange mb-4"></i>
+                        <h3 class="font-heading text-xl mb-2">Online Order</h3>
+                        <p class="text-sm">Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                    </div>
+                    <div class="service-tile bg-white text-center">
+                        <i class="fa fa-3x fa-headset text-brand-orange mb-4"></i>
+                        <h3 class="font-heading text-xl mb-2">24/7 Service</h3>
+                        <p class="text-sm">Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT US SECTION -->
+        <section id="about" class="section-padding bg-light-blue">
+            <div class="container flex-row items-center">
+                <div class="about-image-grid">
+                        <img class="img-1" src="assets/about/about_1.png" alt="Hero Image">
+                        <img class="img-2" src="assets/about/about_2.png" alt="Hero Image">
+                        <img class="img-3" src="assets/about/about_3.png" alt="Hero Image">
+                        <img class="img-4" src="assets/about/about_4.png" alt="Hero Image">
+                </div>
+                <div class="about-content">
+                    <div class="about-title">About Us</div>
+                    <h2 class="about-heading">Welcome to <i class="fa fa-utensils text-brand-orange"></i> Restoran</h2>
+                    <p class="about-description">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+                    <p class="about-description">Stet no et lorem dolore et. Vero ea labore amet diam amet et dolor duo dolor dolore sit justo</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">13</div>
+                            <div class="stat-text">Years of<br><strong>EXPERIENCE</strong></div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50</div>
+                            <div class="stat-text">Popular<br><strong>MASTER CHEFS</strong></div>
+                        </div>
+                    </div>
+                    <button class="read-more-btn">READ MORE</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section id="menu" class="section-padding">
+            <div class="container text-center">
+                <h4 class="font-heading-pacifico text-brand-orange relative section-title inline-block mb-0 text-xl">Food Menu</h4>
+                <h2 class="text-4xl font-heading mb-8 -mt-2">Most Popular Items</h2>
+                <div class="menu-tabs">
+                    <button class="menu-tab active" data-target="breakfast">
+                        <i class="fa fa-coffee"></i>
+                        <div class="menu-tab-content">
+                            <span class="menu-tab-small">Popular</span>
+                            <span class="menu-tab-heading">Breakfast</span>
+                        </div>
+                    </button>
+                    <button class="menu-tab" data-target="lunch">
+                        <i class="fa fa-hamburger"></i>
+                        <div class="menu-tab-content">
+                            <span class="menu-tab-small">Special</span>
+                            <span class="menu-tab-heading">Lunch</span>
+                        </div>
+                    </button>
+                    <button class="menu-tab" data-target="dinner">
+                        <i class="fa fa-utensils"></i>
+                        <div class="menu-tab-content">
+                            <span class="menu-tab-small">Lovely</span>
+                            <span class="menu-tab-heading">Dinner</span>
+                        </div>
+                    </button>
+                </div>
+
+                <div id="menu-container" class="grid-2-col">
+                    <!-- Menu items will be dynamically shown here by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- RESERVATION SECTION -->
+        <section id="reservation" class="section-padding bg-dark-blue">
+            <div class="res-image-section">
+                <img src="assets/booking/booking_img.png" alt="Reservation" class="w-full h-full object-cover"/>
+            </div>
+            <div class="container">
+                <div class="res-content-wrapper">
+                    <div class="res-form-section">
+                        <h4 class="reservation-title font-heading-pacifico text-brand-orange text-xl">Reservation</h4>
+                        <h2 class="text-4xl font-heading text-white">Book A Table Online</h2>
+                        <form id="reservationForm" novalidate>
+                            <div class="grid-2-col">
+                                <div>
+                                    <input type="text" id="res-name" class="form-input" placeholder="Your Name" required maxlength="50" pattern="[A-Za-z\s\-]+">
+                                    <p id="res-name-error" class="error-message"></p>
+                                </div>
+                                <div>
+                                    <input type="email" id="res-email" class="form-input" placeholder="Your Email" required>
+                                    <p id="res-email-error" class="error-message"></p>
+                                </div>
+                                <div>
+                                    <input type="datetime-local" id="res-datetime" class="form-input" required>
+                                    <p id="res-datetime-error" class="error-message"></p>
+                                </div>
+                                <div>
+                                    <select id="res-people" class="form-input" required>
+                                        <option value="">No Of People</option>
+                                        <option value="1">People 1</option>
+                                        <option value="2">People 2</option>
+                                        <option value="3">People 3</option>
+                                        <option value="4">People 4</option>
+                                        <option value="5">People 5</option>
+                                        <option value="6">People 6</option>
+                                        <option value="7">People 7</option>
+                                        <option value="8">People 8</option>
+                                        <option value="9">People 9</option>
+                                        <option value="10">People 10</option>
+                                    </select>
+                                    <p id="res-people-error" class="error-message"></p>
+                                </div>
+                                <div class="col-span-2">
+                                    <textarea id="res-special" class="form-input form-textarea" placeholder="Special Request" maxlength="250" pattern="[A-Za-z\s\-]+"></textarea>
+                                    <p id="res-special-error" class="error-message"></p>
+                                </div>
+                                <div class="col-span-2">
+                                    <button type="submit" class="btn btn-orange w-full">Book Now</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- TEAM INFO SECTION -->
+        <section id="team" class="section-padding">
+            <div class="container text-center">
+                <h4 class="font-heading-pacifico text-brand-orange relative section-title inline-block mb-4 text-xl">Team Members</h4>
+                <h2 class="text-4xl font-heading mb-12">Our Master Chefs</h2>
+                <div class="grid-4-col">
+                    <!-- Team Member 1 -->
+                    <div class="team-tile shadow-lg rounded-lg overflow-hidden">
+                        <div class="team-img-container">
+                           <div class="team-img-placeholder">
+                                <img src="assets/chefs/chef_1.png"/>
+                           </div>
+                           <div class="team-img-overlay"></div>
+                            <div class="social-icons">
+                                <button><i class="fab fa-facebook-f"></i></button>
+                                <button><i class="fab fa-twitter"></i></button>
+                                <button><i class="fab fa-instagram"></i></button>
+                            </div>
+                        </div>
+                        <div class="p-4"><h3 class="text-xl font-heading">Full Name</h3><p>Designation</p></div>
+                    </div>
+                    <!-- Team Member 2 -->
+                    <div class="team-tile shadow-lg rounded-lg overflow-hidden">
+                         <div class="team-img-container">
+                           <div class="team-img-placeholder">
+                                <img src="assets/chefs/chef_2.png"/>
+                           </div>
+                           <div class="team-img-overlay"></div>
+                            <div class="social-icons">
+                                <button><i class="fab fa-facebook-f"></i></button>
+                                <button><i class="fab fa-twitter"></i></button>
+                                <button><i class="fab fa-instagram"></i></button>
+                            </div>
+                        </div>
+                        <div class="p-4"><h3 class="text-xl font-heading">Full Name</h3><p>Designation</p></div>
+                    </div>
+                    <!-- Team Member 3 -->
+                    <div class="team-tile shadow-lg rounded-lg overflow-hidden">
+                         <div class="team-img-container">
+                           <div class="team-img-placeholder">
+                                <img src="assets/chefs/chef_3.png"/>
+                           </div>
+                           <div class="team-img-overlay"></div>
+                            <div class="social-icons">
+                                <button><i class="fab fa-facebook-f"></i></button>
+                                <button><i class="fab fa-twitter"></i></button>
+                                <button><i class="fab fa-instagram"></i></button>
+                            </div>
+                        </div>
+                        <div class="p-4"><h3 class="text-xl font-heading">Full Name</h3><p>Designation</p></div>
+                    </div>
+                    <!-- Team Member 4 -->
+                    <div class="team-tile shadow-lg rounded-lg overflow-hidden">
+                         <div class="team-img-container">
+                           <div class="team-img-placeholder">
+                                <img src="assets/chefs/chef_4.png"/>
+                           </div>
+                           <div class="team-img-overlay"></div>
+                            <div class="social-icons">
+                                <button><i class="fab fa-facebook-f"></i></button>
+                                <button><i class="fab fa-twitter"></i></button>
+                                <button><i class="fab fa-instagram"></i></button>
+                            </div>
+                        </div>
+                        <div class="p-4"><h3 class="text-xl font-heading">Full Name</h3><p>Designation</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- TESTIMONIAL SECTION -->
+        <section id="testimonials" class="section-padding bg-light-blue">
+            <div class="container text-center">
+                 <h4 class="font-heading-pacifico text-brand-orange relative section-title inline-block mb-4 text-xl">Testimonial</h4>
+                 <h2 class="text-4xl font-heading mb-12">Our Clients Say!!!</h2>
+                 <div class="grid-3-col">
+                    <div class="testimonial-tile bg-white">
+                        <i class="fa fa-quote-left fa-2x text-brand-orange mb-4"></i>
+                        <p class="mb-4">Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam</p>
+                        <div class="testimonial-client">
+                            <div class="img-placeholder"><img src="assets/testimonials/testimonial_1.png" alt="Client" class="w-full h-full object-cover"/></div>
+                            <div><h3 class="font-heading">Client Name</h3><p class="text-sm">Profession</p></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-tile highlight bg-white">
+                        <i class="fa fa-quote-left fa-2x text-brand-orange mb-4"></i>
+                        <p class="mb-4">Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam</p>
+                        <div class="testimonial-client">
+                            <div class="img-placeholder"><img src="assets/testimonials/testimonial_2.png" alt="Client" class="w-full h-full object-cover"/></div>
+                            <div><h3 class="font-heading">Client Name</h3><p class="text-sm">Profession</p></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-tile bg-white">
+                        <i class="fa fa-quote-left fa-2x text-brand-orange mb-4"></i>
+                        <p class="mb-4">Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam</p>
+                        <div class="testimonial-client">
+                            <div class="img-placeholder"><img src="assets/testimonials/testimonial_3.png" alt="Client" class="w-full h-full object-cover"/></div>
+                            <div><h3 class="font-heading">Client Name</h3><p class="text-sm">Profession</p></div>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark-blue text-white py-4">
+        <div class="container footer-content">
+            <p>&copy; FoodFront, All Right Reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" class="btn btn-orange flex-row items-center justify-center"><i class="fa fa-arrow-up"></i></button>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <!-- Common JavaScript (Must load first) -->
+    <script src="js/common.js"></script>
+    <script src="js/home.js"></script>
+
+</body>
+</html>

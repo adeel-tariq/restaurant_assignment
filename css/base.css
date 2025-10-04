@@ -1,0 +1,487 @@
+/* =============================================================================
+   RESTAURANT WEBSITE - BASE STYLES
+   Common styles shared across all pages
+   ============================================================================= */
+
+/* =============================================================================
+   ROOT VARIABLES & GLOBAL SETTINGS
+   ============================================================================= */
+:root {
+    --dark-blue: #0F172B;
+    --brand-orange: #FEA116;
+    --light-blue: #F1F8FF;
+    --text-color: #666565;
+    --heading-color: #0F172B;
+}
+
+html {
+    scroll-behavior: smooth;
+    /* Disable rubber band/bounce scrolling */
+    overscroll-behavior: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* =============================================================================
+   BASE STYLES & TYPOGRAPHY
+   ============================================================================= */
+body {
+    font-family: 'Poppins';
+    background-color: #FFFFFF;
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    /* Disable rubber band/bounce scrolling */
+    overscroll-behavior: none;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-heading {
+    font-family: 'Poppins';
+    font-weight: 700;
+    color: var(--heading-color);
+}
+
+.font-heading-pacifico {
+    font-family: 'Pacifico', cursive;
+    font-weight: 700;
+    color: var(--heading-color);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--brand-orange);
+}
+
+/* =============================================================================
+   UTILITY CLASSES
+   ============================================================================= */
+
+/* Layout Utilities */
+.container {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding-left: 3rem;
+    padding-right: 3rem;
+}
+
+.section-padding {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+/* Flexbox Utilities */
+.flex-row {
+    display: flex;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.flex-shrink-0 {
+    flex-shrink: 0;
+}
+
+.flex-1 {
+    flex: 1;
+}
+
+/* Grid Utilities */
+.grid-2-col {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.grid-3-col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.grid-4-col {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.col-span-2 {
+    grid-column: span 2 / span 2;
+}
+
+/* Spacing Utilities */
+.py-4 {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.py-3 {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: 0.25rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.mb-8 { margin-bottom: 2rem; }
+.mb-12 { margin-bottom: 3rem; }
+.mr-3 { margin-right: 0.75rem; }
+.mt-1 { margin-top: 0.25rem; }
+.-mt-2 { margin-top: -0.5rem; }
+.-mt-4 { margin-top: -1rem; }
+
+.p-4 { padding: 1rem; }
+
+/* Color Utilities */
+.bg-white { background-color: #FFFFFF; }
+.bg-dark-blue { background-color: var(--dark-blue); }
+.bg-light-blue { background-color: var(--light-blue); }
+.text-white { color: white; }
+.text-gray-300 { color: #D1D5DB; }
+.text-gray-500 { color: #6B7280; }
+.text-brand-orange { color: var(--brand-orange); }
+
+/* Text Alignment */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+
+/* Display Utilities */
+.relative { position: relative; }
+.inline-block { display: inline-block; }
+.overflow-hidden { overflow: hidden; }
+
+/* Sizing Utilities */
+.w-full { width: 100%; }
+.w-20 { width: 5rem; }
+.h-full { height: 100%; }
+.h-20 { height: 5rem; }
+.h-screen { height: 100vh; }
+.object-cover { object-fit: cover; }
+
+/* Typography Sizing */
+.text-sm { font-size: 0.875rem; }
+.text-xl { font-size: 1.25rem; }
+.text-3xl { font-size: 1.875rem; }
+.text-4xl { font-size: 2.25rem; }
+
+/* Typography Styles */
+.font-bold { font-weight: 700; }
+.italic { font-style: italic; }
+
+/* Border Utilities */
+.rounded-lg { border-radius: 0.5rem; }
+.shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+
+/* =============================================================================
+   BUTTONS
+   ============================================================================= */
+.btn {
+    padding: 1rem 2.5rem;
+    font-family: 'Poppins';
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 2px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-orange {
+    background-color: var(--brand-orange);
+    color: #FFFFFF;
+}
+
+.btn-orange:hover {
+    background-color: #f9b03a;
+    color: #FFFFFF;
+}
+
+/* =============================================================================
+   SECTION TITLES
+   ============================================================================= */
+.section-title {
+    position: relative;
+    z-index: 1;
+    padding: 0 60px;
+}
+
+.section-title::before,
+.section-title::after {
+    position: absolute;
+    content: "";
+    width: 45px;
+    height: 2px;
+    top: 50%;
+    margin-top: -1px;
+    background: var(--brand-orange);
+}
+
+.section-title::before {
+    left: 0;
+}
+
+.section-title::after {
+    right: 0;
+}
+
+/* =============================================================================
+   HEADER & NAVIGATION
+   ============================================================================= */
+.navbar {
+    background-color: transparent;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    padding: 0.75rem 0;
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease;
+    box-shadow: none;
+}
+
+.navbar.scrolled {
+    background-color: var(--dark-blue);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Note: Container layout handled by utility classes in HTML */
+
+.nav-links-container {
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 1rem;
+}
+
+.nav-link {
+    padding: 1rem 1rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 0.875rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: white;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: var(--brand-orange);
+}
+
+.nav-book-btn {
+    margin-left: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.875rem;
+}
+
+
+
+/* =============================================================================
+   BASIC FORM UTILITIES
+   ============================================================================= */
+.error-message {
+    color: #dc3545;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    display: none;
+}
+
+/* =============================================================================
+   FOOTER
+   ============================================================================= */
+.footer {
+    background-color: var(--dark-blue);
+    color: white;
+    padding: 2rem 1rem;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+/* Copyright text styling - Figma specs */
+.footer-content p {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.footer-links a {
+    padding: 0 0.5rem;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--brand-orange);
+}
+
+/* =============================================================================
+   COMMON FORM STYLES
+   ============================================================================= */
+.form-input {
+    border: 1px solid #CED4DA;
+    padding: 0.75rem 1rem;
+    width: 100%;
+    color: #495057;
+    border-radius: 0.25rem;
+    font-family: 'Poppins';
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--brand-orange);
+    box-shadow: 0 0 0 .25rem rgba(254, 161, 22, .25);
+}
+
+.form-input.error {
+    border-color: #dc3545 !important;
+    background-color: #FFF5F5;
+}
+
+.form-input::placeholder {
+    color: #6c757d;
+}
+
+.form-input-full {
+    width: 100%;
+}
+
+/* =============================================================================
+   ADDITIONAL FONT CLASSES
+   ============================================================================= */
+.font-nunito {
+    font-family: 'Nunito';
+    font-weight: 700;
+}
+
+/* =============================================================================
+   HERO SECTION BASE
+   ============================================================================= */
+.hero-section {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 6rem 1rem;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.hero-section nav {
+    color: white;
+}
+
+.hero-section nav a {
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+/* =============================================================================
+
+
+
+/* =============================================================================
+   SCROLL TO TOP BUTTON
+   ============================================================================= */
+#scrollToTopBtn {
+    position: fixed;
+    bottom: 1.875rem;
+    right: 1.875rem;
+    z-index: 99;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+/* =============================================================================
+   SUCCESS POPUP STYLES
+   ============================================================================= */
+.booking-success-popup {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+/* MODAL STYLES (Alternative to SweetAlert2) */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.modal-content {
+    background-color: var(--dark-blue);
+    padding: 2rem;
+    border-radius: 0.75rem;
+    max-width: 384px;
+    width: 100%;
+    color: #FFFFFF;
+    text-align: center;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.modal-icon {
+    color: var(--brand-orange);
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.modal-title {
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: #FFFFFF;
+}
